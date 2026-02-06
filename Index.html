@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Claire 💙</title>
+<style>
+body{
+background:#1e90ff;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:40px;
+}
+button{
+font-size:20px;
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+.yes{background:#00c853;color:white;}
+.no{background:#d32f2f;color:white;}
+img{width:280px;border-radius:20px;margin-top:20px;}
+</style>
+</head>
+<body>
+
+<img src="https://i.imgur.com/7vxNzX2.jpg">
+<h1>Claire 💙</h1>
+<h2>Will you be my Valentine?</h2>
+<p>💖 Join me for a special day! 💖</p>
+
+<button class="yes" onclick="yes()">YES</button>
+<button class="no" onclick="no()">NO</button>
+
+<div id="result"></div>
+
+<script>
+function yes(){
+document.getElementById("result").innerHTML=
+"<h2>YAY!! 🥳🐶</h2><img src='https://i.imgur.com/6XGQF8R.png'>";
+}
+function no(){
+document.getElementById("result").innerHTML=
+"<h2>Oh no 🥺🐶</h2><img src='https://i.imgur.com/UJgYH9y.png'>";
+}
+</script>
+
+<p>Love, Danilo 💙</p>
+</body>
+</html>
